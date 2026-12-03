@@ -626,13 +626,15 @@ _PETSTRINGS[533] = {[1]="Primeval Beetle";[2]="Limited time availability for Fig
 _PETSTRINGS[534] = {[1]="Long-moss Slough-ganger";[2]="Limited time availability for Figments of Splendour and in Traveller's and Adventurer's Lootboxes."}
 _PETSTRINGS[535] = {[1]="Marsh Crocodile Hatchling";[2]="Limited time availability: Legendary Item Reward Track Season 20."}
 _PETSTRINGS[536] = {[1]="Chestnut Brockhound";[2]="Limited time availability: Legendary Item Reward Track Season 20."}
+_PETSTRINGS[537] = {[1]="Brilliant Dove of Courtly Splendour";[2]="Available in the Patron's Simple, Enhanced, or Luxuriant Coffers of Courtly Splendour."}
+_PETSTRINGS[538] = {[1]="Dusky Dove of Courtly Splendour";[2]="Available in the Patron's Simple, Enhanced, or Luxuriant Coffers of Courtly Splendour."}
 
 _PETSTRINGS[1000] = {[1]="Stripey Bat";[2]=""}
 _PETSTRINGS[1001] = {[1]="Tan Bat";[2]=""}
 _PETSTRINGS[1002] = {[1]="Black-wing Kite";[2]=""}
 _PETSTRINGS[1003] = {[1]="Dusk-wing Kite";[2]=""}
 _PETSTRINGS[1004] = {[1]="Cream Corgi";[2]=""}
-_PETSTRINGS[1005] = {[1]="Library Corgi";[2]=""}
+_PETSTRINGS[1005] = {[1]="Library Corgi";[2]="Available from Hobbit Presents as a special Silver Winter Gift."}
 _PETSTRINGS[1006] = {[1]="Winter's Wind";[2]=""}
 _PETSTRINGS[1007] = {[1]="Turquoise Snake";[2]=""}
 _PETSTRINGS[1008] = {[1]="Leafy Green Snake";[2]=""}
@@ -694,7 +696,7 @@ _PETSTRINGS[1064] = {[1]="Molten Mould-burrower";[2]=""}
 _PETSTRINGS[1065] = {[1]="Volcanic Writheresk";[2]=""}
 _PETSTRINGS[1066] = {[1]="Bare Slough-ganger";[2]=""}
 _PETSTRINGS[1067] = {[1]="Brindled Brockhound";[2]=""}
-_PETSTRINGS[1068] = {[1]="Winter Fox";[2]=""}
+_PETSTRINGS[1068] = {[1]="Winter Fox";[2]="Available from Hobbit Presents as a special Silver Winter Gift."}
 _PETSTRINGS[1069] = {[1]="Piebald Long-haired Brockhound";[2]=""}
 _PETSTRINGS[1070] = {[1]="Forest Byrd-back";[2]=""}
 _PETSTRINGS[1071] = {[1]="Piebald Brockhound";[2]=""}
@@ -720,3 +722,5 @@ _PETSTRINGS[1090] = {[1]="Moss-back Byrd-back";[2]=""}
 _PETSTRINGS[1091] = {[1]="Rosy Byrd-back";[2]=""}
 _PETSTRINGS[1092] = {[1]="Cinder Wulf-hund";[2]=""}
 _PETSTRINGS[1093] = {[1]="Primeval Juvenile Sûlok";[2]=""}
+_PETSTRINGS[1094] = {[1]="Dappled Brockhound";[2]="Available for barter during the Yule Festival."}
+_PETSTRINGS[1095] = {[1]="Sugar-plum Hedgehog";[2]="Available for barter during the Yule Festival."}

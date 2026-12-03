@@ -628,6 +628,8 @@ _PETSTRINGS[533] = {[1]="Primeval Beetle";[2]=""}
 _PETSTRINGS[534] = {[1]="Long-moss Slough-ganger";[2]=""}
 _PETSTRINGS[535] = {[1]="Болотный крокодильчик";[2]=""}
 _PETSTRINGS[536] = {[1]="Chestnut Brockhound";[2]=""}
+_PETSTRINGS[537] = {[1]="null";[2]=""}
+_PETSTRINGS[538] = {[1]="null";[2]=""}
 
 _PETSTRINGS[1000] = {[1]="Полосатая летучая мышь";[2]="НЕ ОПУБЛИКОВАНО"}
 _PETSTRINGS[1001] = {[1]="Палевая летучая мышь";[2]="НЕ ОПУБЛИКОВАНО"}
@@ -722,3 +724,5 @@ _PETSTRINGS[1090] = {[1]="Moss-back Byrd-back";[2]=""}
 _PETSTRINGS[1091] = {[1]="Rosy Byrd-back";[2]=""}
 _PETSTRINGS[1092] = {[1]="Cinder Wulf-hund";[2]=""}
 _PETSTRINGS[1093] = {[1]="Primeval Juvenile Sûlok";[2]=""}
+_PETSTRINGS[1094] = {[1]="null";[2]=""}
+_PETSTRINGS[1095] = {[1]="null";[2]=""}

@@ -625,13 +625,15 @@ _PETSTRINGS[533] = {[1]="Scarabée primitif";[2]="Disponibilité limitée pour l
 _PETSTRINGS[534] = {[1]="Cliquebourbier moussu";[2]="Disponibilité limitée pour les Mirages de splendeur et dans les coffres à butin de voyageur et d'aventurier."}
 _PETSTRINGS[535] = {[1]="Jeune crocodile des marais";[2]="Offre à durée limitée : suivi de récompense d’objets légendaires de la saison 20."}
 _PETSTRINGS[536] = {[1]="Chien de braque châtain";[2]="Offre à durée limitée : suivi de récompense d’objets légendaires de la saison 20."}
+_PETSTRINGS[537] = {[1]="Colombe brillante de la splendeur raffinée";[2]="Disponible dans le Coffre simple, amélioré ou luxuriant du client de la splendeur raffinée."}
+_PETSTRINGS[538] = {[1]="Colombe sombre de la splendeur raffinée";[2]="Disponible dans le Coffre simple, amélioré ou luxuriant du client de la splendeur raffinée."}
 
 _PETSTRINGS[1000] = {[1]="Chauve-souris rayée";[2]=""}
 _PETSTRINGS[1001] = {[1]="Chauve-souris brunie";[2]=""}
 _PETSTRINGS[1002] = {[1]="Cerf-volant des ailes noires";[2]=""}
 _PETSTRINGS[1003] = {[1]="Cerf-volant des ailes du crépuscule";[2]=""}
 _PETSTRINGS[1004] = {[1]="Corgi crème";[2]=""}
-_PETSTRINGS[1005] = {[1]="Corgi de bibliothèque";[2]=""}
+_PETSTRINGS[1005] = {[1]="Corgi de bibliothèque";[2]="Disponible dans les cadeaux de Hobbits comme cadeau spécial d'hiver en argent."}
 _PETSTRINGS[1006] = {[1]="Vent d'hiver";[2]=""}
 _PETSTRINGS[1007] = {[1]="Serpent turquoise";[2]=""}
 _PETSTRINGS[1008] = {[1]="Serpent vert forêt";[2]=""}
@@ -693,7 +695,7 @@ _PETSTRINGS[1064] = {[1]="Fouisseur de moisissures en fusion";[2]=""}
 _PETSTRINGS[1065] = {[1]="Frétillask volcanique";[2]=""}
 _PETSTRINGS[1066] = {[1]="Cliquebourbier simple";[2]=""}
 _PETSTRINGS[1067] = {[1]="Chien de braque bringué";[2]=""}
-_PETSTRINGS[1068] = {[1]="Renard d'hiver";[2]=""}
+_PETSTRINGS[1068] = {[1]="Renard d'hiver";[2]="Disponible dans les cadeaux de Hobbits comme cadeau spécial d'hiver en argent."}
 _PETSTRINGS[1069] = {[1]="Chien de braque pie à poil long";[2]=""}
 _PETSTRINGS[1070] = {[1]="Échinoisel des forêts";[2]=""}
 _PETSTRINGS[1071] = {[1]="Chien de braque pie";[2]=""}
@@ -719,3 +721,5 @@ _PETSTRINGS[1090] = {[1]="Échinoisel moussu";[2]=""}
 _PETSTRINGS[1091] = {[1]="Échinoisel rose";[2]=""}
 _PETSTRINGS[1092] = {[1]="Chien-loup cendré";[2]=""}
 _PETSTRINGS[1093] = {[1]="Jeune sûlok primitif";[2]=""}
+_PETSTRINGS[1094] = {[1]="Chien de braque pommelé";[2]="Disponible par échange au cours du festival de Yule."}
+_PETSTRINGS[1095] = {[1]="Hérisson en prune confite";[2]="Disponible par échange au cours du festival de Yule."}

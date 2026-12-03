@@ -622,13 +622,15 @@ _PETSTRINGS[533] = {[1]="Urzeitlicher Käfer";[2]="Prachtstücke des Glanzes nur
 _PETSTRINGS[534] = {[1]="Langmoos-Sumpfgänger";[2]="Prachtstücke des Glanzes nur für begrenzte Zeit und in Abenteurer- und Reisenden-Schatzkästchen verfügbar."}
 _PETSTRINGS[535] = {[1]="Sumpfkrokodiljunges";[2]="Nur für kurze Zeit verfügbar: Belohnungsleiste für legendäre Gegenstände - Saison 20"}
 _PETSTRINGS[536] = {[1]="Kastanienbrauner Brockhund";[2]="Nur für kurze Zeit verfügbar: Belohnungsleiste für legendäre Gegenstände - Saison 20"}
+_PETSTRINGS[537] = {[1]="Brillante Taube der höfischen Pracht";[2]="Erhältlich in der einfachen, verbesserten oder luxuriösen Truhe des Gasts der höfischen Pracht."}
+_PETSTRINGS[538] = {[1]="Dunkle Taube der höfischen Pracht";[2]="Erhältlich in der einfachen, verbesserten oder luxuriösen Truhe des Gasts der höfischen Pracht."}
 
 _PETSTRINGS[1000] = {[1]="Gestreifte Fledermaus";[2]=""}
 _PETSTRINGS[1001] = {[1]="Hellbraune Fledermaus";[2]=""}
 _PETSTRINGS[1002] = {[1]="Schwarzschwingendrachen";[2]=""}
 _PETSTRINGS[1003] = {[1]="Dämmerschwingendrachen";[2]=""}
 _PETSTRINGS[1004] = {[1]="Cremefarbener Corgi";[2]=""}
-_PETSTRINGS[1005] = {[1]="Bibliothekscorgi";[2]=""}
+_PETSTRINGS[1005] = {[1]="Bibliothekscorgi";[2]="Erhältlich durch Hobbit-Geschenke als besonderes silbernes Wintergeschenk."}
 _PETSTRINGS[1006] = {[1]="Winterwind";[2]=""}
 _PETSTRINGS[1007] = {[1]="Türkise Schlange";[2]=""}
 _PETSTRINGS[1008] = {[1]="Blattgrüne Schlange";[2]=""}
@@ -690,7 +692,7 @@ _PETSTRINGS[1064] = {[1]="Geschmolzener Modergräber";[2]=""}
 _PETSTRINGS[1065] = {[1]="Vulkan-Schlängelgecko";[2]=""}
 _PETSTRINGS[1066] = {[1]="Nackter Sumpfgänger";[2]=""}
 _PETSTRINGS[1067] = {[1]="Gestreifter Brockhund";[2]=""}
-_PETSTRINGS[1068] = {[1]="Winterfuchs";[2]=""}
+_PETSTRINGS[1068] = {[1]="Winterfuchs";[2]="Erhältlich durch Hobbit-Geschenke als besonderes silbernes Wintergeschenk."}
 _PETSTRINGS[1069] = {[1]="Buntscheckiger Langhaarbrockhund";[2]=""}
 _PETSTRINGS[1070] = {[1]="Wald-Byrdbuckel";[2]=""}
 _PETSTRINGS[1071] = {[1]="Buntscheckiger Brockhund";[2]=""}
@@ -716,3 +718,5 @@ _PETSTRINGS[1090] = {[1]="Moosrücken-Byrdbuckel";[2]=""}
 _PETSTRINGS[1091] = {[1]="Rosafarbener Byrdbuckel";[2]=""}
 _PETSTRINGS[1092] = {[1]="Asche-Wulfhund";[2]=""}
 _PETSTRINGS[1093] = {[1]="Urzeitliches Sûlok-Jungtier";[2]=""}
+_PETSTRINGS[1094] = {[1]="Scheckiger Brockhund";[2]="Während des Julfests per Tauschhandel erhältlich."}
+_PETSTRINGS[1095] = {[1]="Zimtpflaumen-Igel";[2]="Während des Julfests per Tauschhandel erhältlich."}
